@@ -1,28 +1,47 @@
-# 💖 Love Adventure — Petualangan Menuju Hatimu
+# 💖 Love Adventure untuk Indah
 
-> Sebuah game web kecil yang dibuat bukan hanya dengan kode, tetapi juga dengan kenangan, doa, dan rasa sayang.
+> Untuk Indah, seseorang yang namanya tidak hanya tertulis di variabel kode, tapi juga di alasan kenapa project kecil ini dibuat.
 
-**Love Adventure** adalah game petualangan romantis berbasis PHP, HTML, CSS, dan JavaScript. Di dalamnya, seseorang yang spesial akan diajak melewati beberapa tempat penuh makna, menjawab kuis kenangan, membuka surat cinta, menyelesaikan teka-teki, memilih bintang harapan, menangkap hati kecil, lalu sampai di sebuah akhir manis: **Istana Hati**.
+**Love Adventure untuk Indah** adalah game web romantis berbasis **PHP, HTML, CSS, dan JavaScript**. Project ini dibuat sebagai petualangan kecil yang membawa Indah melewati kenangan, surat cinta, teka-teki, doa, dan kejutan terakhir yang tersimpan di **Istana Hati**.
 
-Proyek ini cocok untuk hadiah ulang tahun, anniversary, permintaan maaf, kejutan pasangan, atau sekadar cara sederhana untuk berkata:
+Ini bukan sekadar halaman web.
+Ini adalah cara sederhana untuk berkata:
 
-> “Aku ingat perjalanan kita, dan aku masih ingin melanjutkannya bersamamu.”
+> “Indah, kamu adalah bagian paling manis dari ceritaku.”
+
+---
+
+## 🌷 Tentang Project Ini
+
+Project ini dibuat khusus untuk **Indah**. Di dalamnya, Indah akan diajak masuk ke dunia kecil yang penuh warna, musik, foto, pesan rahasia, dan momen-momen romantis.
+
+Setiap scene punya makna:
+
+- **Gerbang Kenangan** sebagai awal perjalanan.
+- **Taman Pertemuan** sebagai tempat mengingat momen pertama.
+- **Hutan Pesan** sebagai tempat surat-surat kecil dibuka.
+- **Jembatan Cinta** sebagai tempat teka-teki hati dijawab.
+- **Danau Bintang** sebagai tempat doa-doa baik dipilih.
+- **Misi Tangkap Hati** sebagai permainan kecil sebelum kejutan terakhir.
+- **Istana Hati** sebagai tempat pesan utama untuk Indah terbuka.
+
+Semua bagian dibuat agar Indah merasa bahwa game ini memang bukan untuk siapa-siapa, melainkan untuk dirinya.
 
 ---
 
 ## ✨ Fitur Utama
 
-- 🎂 **Opening romantis** dengan efek teks berjalan.
-- 🌷 **Kuis kenangan** yang bisa kamu ubah sesuai cerita kalian.
-- 💌 **Surat cinta interaktif** yang terbuka satu per satu.
-- 🌉 **Teka-teki cinta** dengan sistem jawaban dan petunjuk.
-- 🌙 **Bintang harapan** berisi doa-doa manis untuk orang tersayang.
-- 💖 **Mini game tangkap hati** sebelum membuka kejutan terakhir.
-- 🏰 **Final message** berisi ucapan ulang tahun dan pesan pribadi.
-- 🎵 **Musik latar romantis** dari file `audio/lagu.mp3`.
-- 🖼️ **Foto kenangan** dari file `foto.jpg`.
-- 💾 **Progress tersimpan otomatis** di browser menggunakan `localStorage`.
-- 🎉 **Animasi hati dan confetti** untuk membuat suasana lebih hidup.
+- 🎂 Opening romantis dengan efek teks berjalan.
+- 🌷 Kuis kenangan yang dibuat personal untuk Indah.
+- 💌 Surat cinta interaktif yang bisa dibuka satu per satu.
+- 🌉 Teka-teki cinta dengan jawaban dan petunjuk.
+- 🌙 Bintang harapan berisi doa-doa baik untuk Indah.
+- 💖 Mini game tangkap hati sebelum membuka kejutan akhir.
+- 🏰 Pesan terakhir berisi ucapan ulang tahun dan rasa sayang.
+- 🎵 Musik latar romantis dari file `audio/lagu.mp3`.
+- 🖼️ Foto spesial dari file `foto.jpg`.
+- 💾 Progress tersimpan otomatis di browser menggunakan `localStorage`.
+- 🎉 Animasi hati dan confetti agar suasana terasa lebih hidup.
 
 ---
 
@@ -67,22 +86,22 @@ C:\xampp\htdocs\
 http://localhost/love-adventure/
 ```
 
-Kalau halaman sudah terbuka, biarkan petualangan kecil itu mulai menyapa seseorang yang kamu sayangi. 💕
+Setelah halaman terbuka, biarkan petualangan kecil ini menyapa Indah pelan-pelan. 💕
 
 ---
 
-## 🛠️ Bagian yang Bisa Kamu Ubah
+## 🛠️ Konfigurasi Utama
 
 Semua pengaturan utama ada di bagian atas file `index.php`.
 
-### 1. Nama pasangan dan nama pengirim
+### 1. Nama Indah dan nama pembuat
 
 ```php
 $namaPacar = "Indah";
 $namaKamu = "Muhammad Akbar Akhmad";
 ```
 
-Ubah sesuai nama orang yang ingin kamu beri kejutan dan namamu sendiri.
+Bagian ini menentukan nama yang akan muncul di game. Karena project ini dibuat khusus untuk Indah, nama `Indah` menjadi pusat dari cerita kecil ini.
 
 ---
 
@@ -92,11 +111,7 @@ Ubah sesuai nama orang yang ingin kamu beri kejutan dan namamu sendiri.
 $gameTitle = "Petualangan Menuju Hatimu";
 ```
 
-Kamu bisa menggantinya menjadi judul yang lebih personal, misalnya:
-
-```php
-$gameTitle = "Misi Kecil Untuk Senyummu";
-```
+Judul ini menggambarkan inti project: sebuah perjalanan kecil yang ujungnya bukan sekadar menang game, tapi sampai ke hati Indah.
 
 ---
 
@@ -106,13 +121,13 @@ $gameTitle = "Misi Kecil Untuk Senyummu";
 $openingText = "Di hari spesial ini, sebuah dunia kecil terbuka hanya untukmu...";
 ```
 
-Bagian ini akan muncul di awal game dengan efek mengetik. Buatlah seolah-olah game ini sedang membuka pintu ke cerita kalian berdua.
+Teks ini akan muncul di awal game dengan efek mengetik. Bagian ini seperti pintu pertama sebelum Indah masuk ke cerita yang sudah disiapkan untuknya.
 
 ---
 
-### 4. Kuis kenangan
+## 🌷 Kuis Kenangan
 
-Edit array `$quiz` untuk mengganti pertanyaan, pilihan jawaban, jawaban benar, dan petunjuk.
+Bagian kuis ada pada array `$quiz`.
 
 ```php
 $quiz = [
@@ -125,13 +140,13 @@ $quiz = [
 ];
 ```
 
-Gunakan pertanyaan yang hanya kalian berdua tahu. Semakin personal, semakin terasa hangat.
+Kuis ini dibuat agar Indah tidak hanya bermain, tapi juga mengingat kembali momen-momen yang pernah menjadi bagian dari perjalanan kalian.
 
 ---
 
-### 5. Surat cinta
+## 💌 Surat untuk Indah
 
-Edit array `$letters` untuk mengubah isi surat yang akan dibuka di **Hutan Pesan**.
+Surat cinta berada di array `$letters`.
 
 ```php
 $letters = [
@@ -143,13 +158,13 @@ $letters = [
 ];
 ```
 
-Isi surat bisa berupa ucapan terima kasih, permintaan maaf, rasa rindu, atau janji sederhana yang ingin kamu jaga.
+Setiap surat adalah potongan kecil dari perasaan yang mungkin tidak selalu sempat terucap langsung. Di sini, kata-kata diberi tempat agar Indah bisa membacanya satu per satu.
 
 ---
 
-### 6. Teka-teki cinta
+## 🌉 Teka-teki Cinta
 
-Edit array `$riddles` untuk mengatur pertanyaan, daftar jawaban yang diterima, dan hint.
+Teka-teki berada di array `$riddles`.
 
 ```php
 $riddles = [
@@ -161,13 +176,13 @@ $riddles = [
 ];
 ```
 
-Jawaban akan dinormalisasi oleh sistem, sehingga huruf besar/kecil dan tanda baca tidak terlalu berpengaruh.
+Jawaban akan dinormalisasi oleh sistem, jadi huruf besar/kecil dan tanda baca tidak terlalu berpengaruh. Yang penting, Indah bisa sampai ke jawaban yang benar dengan senyum kecil di wajahnya.
 
 ---
 
-### 7. Bintang harapan
+## 🌙 Bintang Harapan untuk Indah
 
-Edit array `$wishes` untuk mengubah doa yang akan dipilih pemain di **Danau Bintang**.
+Doa dan harapan berada di array `$wishes`.
 
 ```php
 $wishes = [
@@ -179,17 +194,21 @@ $wishes = [
 ];
 ```
 
-Pemain perlu memilih 3 bintang sebelum lanjut ke misi berikutnya.
+Di bagian ini, Indah akan memilih beberapa bintang. Setiap bintang membawa doa baik: bahagia, sehat, kuat, dimudahkan langkahnya, dan selalu merasa dicintai.
 
 ---
 
-### 8. Pesan terakhir
+## 🏰 Pesan Terakhir
+
+Pesan utama berada di variabel `$finalMessage`.
 
 ```php
 $finalMessage = "Selamat ulang tahun, sayang...";
 ```
 
-Ini adalah bagian paling penting. Tulis pelan-pelan. Bayangkan dia sedang membaca pesan itu sambil tersenyum.
+Ini adalah bagian paling penting dari seluruh project. Setelah semua scene dilewati, Indah akan sampai di akhir perjalanan dan membaca pesan yang memang disiapkan khusus untuknya.
+
+Bagian ini bisa kamu ubah menjadi lebih panjang, lebih personal, atau lebih sederhana. Yang penting, tulis dengan jujur.
 
 ---
 
@@ -203,7 +222,7 @@ foto.jpg
 
 Untuk menggantinya:
 
-1. Siapkan foto favorit kalian.
+1. Siapkan foto terbaik atau foto yang punya kenangan dengan Indah.
 2. Ubah nama file menjadi `foto.jpg`.
 3. Timpa file lama di folder utama `love-adventure`.
 
@@ -221,7 +240,7 @@ audio/lagu.mp3
 
 Untuk menggantinya:
 
-1. Siapkan lagu romantis pilihanmu.
+1. Siapkan lagu romantis yang punya makna untuk kalian.
 2. Ubah nama file menjadi `lagu.mp3`.
 3. Simpan di folder `audio/`.
 
@@ -246,40 +265,15 @@ Kamu bisa mengganti file-file tersebut dengan gambar lain, asal nama filenya tet
 
 ---
 
-## 🧭 Alur Petualangan
+## 💾 Penyimpanan Progress
 
-1. **Gerbang Kenangan**  
-   Pemain membaca pembuka dan mulai petualangan.
-
-2. **Taman Pertemuan**  
-   Pemain menjawab kuis tentang kenangan kalian.
-
-3. **Hutan Pesan**  
-   Pemain membuka beberapa surat cinta.
-
-4. **Jembatan Cinta**  
-   Pemain menjawab teka-teki romantis.
-
-5. **Danau Bintang**  
-   Pemain memilih 3 doa atau harapan.
-
-6. **Misi Tangkap Hati**  
-   Pemain menangkap hati kecil sampai target terpenuhi.
-
-7. **Istana Hati**  
-   Pesan terakhir, foto, dan kejutan utama terbuka.
-
----
-
-## 💾 Tentang Penyimpanan Progress
-
-Game ini menyimpan progress di browser menggunakan `localStorage` dengan key berdasarkan versi game.
+Game ini menyimpan progress di browser menggunakan `localStorage`.
 
 ```js
 const storageKey = "love-adventure-state-" + game.version;
 ```
 
-Artinya, kalau halaman ditutup lalu dibuka lagi di browser yang sama, progress masih bisa dilanjutkan.
+Artinya, kalau halaman ditutup lalu dibuka lagi di browser yang sama, progress Indah masih bisa dilanjutkan.
 
 Untuk mengulang dari awal, klik tombol:
 
@@ -299,14 +293,14 @@ Mulai Ulang
 
 ---
 
-## 💡 Tips Membuatnya Lebih Personal
+## 💡 Tips agar Lebih Spesial untuk Indah
 
-- Ganti pertanyaan kuis dengan momen nyata kalian.
-- Isi surat dengan kalimat yang terdengar seperti dirimu sendiri.
-- Pakai foto yang punya cerita, bukan sekadar foto bagus.
+- Pakai pertanyaan kuis yang hanya kalian berdua tahu.
+- Tambahkan kalimat yang sering kamu ucapkan ke Indah.
+- Gunakan foto yang punya cerita, bukan hanya foto yang bagus.
 - Pilih lagu yang pernah kalian dengar bersama.
-- Tambahkan inside joke kecil agar dia merasa game ini benar-benar dibuat khusus untuknya.
-- Tulis `finalMessage` dengan jujur. Tidak harus puitis, yang penting tulus.
+- Sisipkan inside joke kecil agar Indah merasa game ini benar-benar dibuat untuknya.
+- Tulis pesan akhir dengan bahasa yang paling mirip dirimu sendiri.
 
 ---
 
@@ -319,17 +313,18 @@ Mulai Ulang
 
 ---
 
-## 🌹 Penutup
+## 🌹 Penutup untuk Indah
 
-Kode ini mungkin sederhana, tapi maksudnya tidak pernah sederhana.
+Indah,
 
-Di balik setiap tombol, scene, surat, dan hati yang dikumpulkan, ada satu pesan yang ingin disampaikan:
+Kalau suatu hari kamu membuka project ini, semoga kamu tahu bahwa setiap baris kode di dalamnya punya satu tujuan sederhana: membuatmu tersenyum.
 
-> “Aku membuat ini karena kamu berarti.”
+Game ini mungkin kecil. Fiturnya mungkin sederhana. Tapi rasa yang ingin disampaikan di dalamnya tidak kecil sama sekali.
 
-Semoga game kecil ini bisa menjadi cara manis untuk membuat seseorang merasa dipilih, dihargai, dan dicintai. 💖
+> “Untuk Indah, terima kasih sudah menjadi alasan di balik petualangan ini. Semoga kamu selalu merasa dipilih, dihargai, dan dicintai.”
 
 ---
 
 Dibuat dengan hati,  
-untuk seseorang yang pantas menerima banyak bahagia.
+oleh **Muhammad Akbar Akhmad**,  
+untuk **Indah**, seseorang yang terkhusus. 💖
